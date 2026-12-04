@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap');
+
+body {
+    font-family: 'Cairo', sans-serif;
+    background: linear-gradient(135deg, #f0f4f8 0%, #d9e2ec 100%);
+    min-height: 100vh;
+}
+
+.header-banner {
+    background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+}
+
+.student-item-card {
+    background-color: #f8fafc;
+    border-right: 4px solid #198754;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.student-item-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+.mercy-highlight {
+    background: linear-gradient(135deg, #fff8e1 0%, #ffecb3 100%);
+    border-right: 5px solid #ffc107;
+}
